@@ -1,0 +1,1 @@
+let numeroTabuada = Numbe(prompt("digite"))
